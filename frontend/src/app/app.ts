@@ -1215,9 +1215,8 @@ interface WeekDayColumn {
 })
 export class App implements OnInit {
   private http = inject(HttpClient);
-  private apiUrl = 'http://localhost:3000/api';
+private apiUrl = 'https://calendariodemoclinica.onrender.com/api';
 
-  // Modal de bienvenida al entrar
   showWelcomeModal = signal<boolean>(true);
 
   // Navegación principal
